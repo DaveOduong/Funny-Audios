@@ -3,6 +3,8 @@
 2. Goyim [sample.mp3](https://github.com/user-attachments/files/35837534/sample.mp3)
 3. You're a loser [sample.mp3](https://github.com/user-attachments/files/35888976/sample.mp3)
 4. Iron in him[sample.mp3](https://github.com/user-attachments/files/35903883/x-downloader.com_dAC1IQ.mp3)
+5. We tried [sample.mp3](https://github.com/user-attachments/files/35908436/x-downloader.com_RpTSHf.mp3)
+
 
 
 
